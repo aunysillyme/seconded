@@ -1,6 +1,6 @@
 # SECONDED
 
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/aunysillyme-dev/seconded/badge)](https://scorecard.dev/viewer/?uri=github.com/aunysillyme-dev/seconded)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/aunysillyme/seconded/badge)](https://scorecard.dev/viewer/?uri=github.com/aunysillyme/seconded)
 
 **A concern is heard when a second person has it too.**
 
@@ -38,3 +38,21 @@ Made in a 30-minute live build window for **[Camp AI](https://campai.space)**, S
 Camp AI is run by Cortex Research Group: a theme drops, everyone builds against the clock, then everyone rates everyone. It is the reason this exists, and the 30 minutes is the point.
 
 Shout out to Mansa for running it: [@NFTmansa](https://x.com/NFTmansa) on X, [NFTcolumn](https://github.com/NFTcolumn) on GitHub. The platform itself is open source under MIT: [cortexresearch/camp-ai-platform](https://github.com/cortexresearch/camp-ai-platform).
+
+## Common questions
+
+### How does SECONDED protect anonymity when reviewing a plan?
+
+No names are ever collected. Every participant flags at least two lines, a lone flag stays sealed, and a concern unseals only when a second person independently flags the same line.
+
+### What is SECONDED best used for?
+
+It works well for product specs, project plans, launch checklists, and team retrospectives where people hesitate to voice a red flag unless they know someone else sees it too.
+
+### What happens after a concern is seconded?
+
+Every unsealed concern appears on the shared board so the plan owner can address each corroborated risk directly before execution starts.
+
+### Can I run SECONDED for free?
+
+Yes. Use the live hosted app at [aunysillyme.github.io/seconded](https://aunysillyme.github.io/seconded/) or self-host the static HTML frontend and Cloudflare Worker on free tiers.

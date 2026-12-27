@@ -1,0 +1,11 @@
+# SECONDED
+
+> Anonymous team feedback and group red-flag detector: flag concerns privately on any plan, sealed until a second person independently flags the line.
+
+Live app: https://aunysillyme.github.io/seconded/
+
+## Overview
+
+- [README](https://github.com/aunysillyme/seconded/blob/main/README.md): Mechanics, stack, audit notes, and common questions.
+- [Frontend source](https://github.com/aunysillyme/seconded/blob/main/index.html): Single-file HTML/JS frontend.
+- [More projects by Auny](https://aunysillyme.dev): Open-source AI tools and web apps by AunySillyMe.
